@@ -1,0 +1,1 @@
+javac --release 8 -classpath "C:\Program Files (x86)\Apache Software Foundation\Tomcat 9.0\lib\servlet-api.jar" -d WebContent\WEB-INF\classes src\com\example\model\*.java src\com\example\storage\*.java src\com\example\servlet\*.java
